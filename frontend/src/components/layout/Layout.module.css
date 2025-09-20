@@ -1,0 +1,25 @@
+.layout {
+  min-height: 100vh;
+  background: #f7f9fa;
+}
+
+.main {
+  min-height: calc(100vh - 64px);
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px 16px;
+}
+
+@media (max-width: 768px) {
+  .main {
+    min-height: calc(100vh - 56px);
+    padding: 16px 12px;
+  }
+}
+
+@media (max-width: 480px) {
+  .main {
+    min-height: calc(100vh - 52px);
+    padding: 12px 8px;
+  }
+}
